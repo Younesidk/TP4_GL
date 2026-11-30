@@ -1,0 +1,14 @@
+/workspaces/codespaces-blank/TP4_GL_Association/bin/Debug/net10.0/TP4_GL_Association
+/workspaces/codespaces-blank/TP4_GL_Association/bin/Debug/net10.0/TP4_GL_Association.deps.json
+/workspaces/codespaces-blank/TP4_GL_Association/bin/Debug/net10.0/TP4_GL_Association.runtimeconfig.json
+/workspaces/codespaces-blank/TP4_GL_Association/bin/Debug/net10.0/TP4_GL_Association.dll
+/workspaces/codespaces-blank/TP4_GL_Association/bin/Debug/net10.0/TP4_GL_Association.pdb
+/workspaces/codespaces-blank/TP4_GL_Association/obj/Debug/net10.0/TP4_GL_Association.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/codespaces-blank/TP4_GL_Association/obj/Debug/net10.0/TP4_GL_Association.AssemblyInfoInputs.cache
+/workspaces/codespaces-blank/TP4_GL_Association/obj/Debug/net10.0/TP4_GL_Association.AssemblyInfo.cs
+/workspaces/codespaces-blank/TP4_GL_Association/obj/Debug/net10.0/TP4_GL_Association.csproj.CoreCompileInputs.cache
+/workspaces/codespaces-blank/TP4_GL_Association/obj/Debug/net10.0/TP4_GL_Association.dll
+/workspaces/codespaces-blank/TP4_GL_Association/obj/Debug/net10.0/refint/TP4_GL_Association.dll
+/workspaces/codespaces-blank/TP4_GL_Association/obj/Debug/net10.0/TP4_GL_Association.pdb
+/workspaces/codespaces-blank/TP4_GL_Association/obj/Debug/net10.0/TP4_GL_Association.genruntimeconfig.cache
+/workspaces/codespaces-blank/TP4_GL_Association/obj/Debug/net10.0/ref/TP4_GL_Association.dll
