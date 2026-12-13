@@ -12,3 +12,20 @@
 /workspaces/codespaces-blank/TP4_GL_Association/obj/Debug/net10.0/TP4_GL_Association.pdb
 /workspaces/codespaces-blank/TP4_GL_Association/obj/Debug/net10.0/TP4_GL_Association.genruntimeconfig.cache
 /workspaces/codespaces-blank/TP4_GL_Association/obj/Debug/net10.0/ref/TP4_GL_Association.dll
+C:\.Younes Personal Stuff\Coding Folder\04 - School and Learning\GL\TP4\TP4_GL\TP4_GL_Association\bin\Debug\net10.0\TP4_GL_Association.exe
+C:\.Younes Personal Stuff\Coding Folder\04 - School and Learning\GL\TP4\TP4_GL\TP4_GL_Association\bin\Debug\net10.0\TP4_GL_Association.deps.json
+C:\.Younes Personal Stuff\Coding Folder\04 - School and Learning\GL\TP4\TP4_GL\TP4_GL_Association\bin\Debug\net10.0\TP4_GL_Association.runtimeconfig.json
+C:\.Younes Personal Stuff\Coding Folder\04 - School and Learning\GL\TP4\TP4_GL\TP4_GL_Association\bin\Debug\net10.0\TP4_GL_Association.runtimeconfig.dev.json
+C:\.Younes Personal Stuff\Coding Folder\04 - School and Learning\GL\TP4\TP4_GL\TP4_GL_Association\bin\Debug\net10.0\TP4_GL_Association.dll
+C:\.Younes Personal Stuff\Coding Folder\04 - School and Learning\GL\TP4\TP4_GL\TP4_GL_Association\bin\Debug\net10.0\TP4_GL_Association.pdb
+C:\.Younes Personal Stuff\Coding Folder\04 - School and Learning\GL\TP4\TP4_GL\TP4_GL_Association\obj\Debug\net10.0\TP4_GL_Association.GeneratedMSBuildEditorConfig.editorconfig
+C:\.Younes Personal Stuff\Coding Folder\04 - School and Learning\GL\TP4\TP4_GL\TP4_GL_Association\obj\Debug\net10.0\TP4_GL_Association.AssemblyInfoInputs.cache
+C:\.Younes Personal Stuff\Coding Folder\04 - School and Learning\GL\TP4\TP4_GL\TP4_GL_Association\obj\Debug\net10.0\TP4_GL_Association.AssemblyInfo.cs
+C:\.Younes Personal Stuff\Coding Folder\04 - School and Learning\GL\TP4\TP4_GL\TP4_GL_Association\obj\Debug\net10.0\TP4_GL_Association.csproj.CoreCompileInputs.cache
+C:\.Younes Personal Stuff\Coding Folder\04 - School and Learning\GL\TP4\TP4_GL\TP4_GL_Association\obj\Debug\net10.0\TP4_GL_Association.sourcelink.json
+C:\.Younes Personal Stuff\Coding Folder\04 - School and Learning\GL\TP4\TP4_GL\TP4_GL_Association\obj\Debug\net10.0\TP4_GL_Association.dll
+C:\.Younes Personal Stuff\Coding Folder\04 - School and Learning\GL\TP4\TP4_GL\TP4_GL_Association\obj\Debug\net10.0\refint\TP4_GL_Association.dll
+C:\.Younes Personal Stuff\Coding Folder\04 - School and Learning\GL\TP4\TP4_GL\TP4_GL_Association\obj\Debug\net10.0\TP4_GL_Association.pdb
+C:\.Younes Personal Stuff\Coding Folder\04 - School and Learning\GL\TP4\TP4_GL\TP4_GL_Association\obj\Debug\net10.0\TP4_GL_Association.genruntimeconfig.cache
+C:\.Younes Personal Stuff\Coding Folder\04 - School and Learning\GL\TP4\TP4_GL\TP4_GL_Association\obj\Debug\net10.0\ref\TP4_GL_Association.dll
+C:\.Younes Personal Stuff\Coding Folder\04 - School and Learning\GL\TP4\TP4_GL\TP4_GL_Association\obj\Debug\net10.0\TP4_GL_A.4201424D.Up2Date

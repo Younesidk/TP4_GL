@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TP4_GL_Association")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2701f90dedbca2cc48918e7cadc6b99f35ca2f88")]
 [assembly: System.Reflection.AssemblyProductAttribute("TP4_GL_Association")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TP4_GL_Association")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

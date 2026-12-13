@@ -1,25 +1,32 @@
 {
   "format": 1,
   "restore": {
-    "/workspaces/codespaces-blank/TP4_GL_Association/TP4_GL_Association.csproj": {}
+    "C:\\.Younes Personal Stuff\\Coding Folder\\04 - School and Learning\\GL\\TP4\\TP4_GL\\TP4_GL_Association\\TP4_GL_Association.csproj": {}
   },
   "projects": {
-    "/workspaces/codespaces-blank/TP4_GL_Association/TP4_GL_Association.csproj": {
+    "C:\\.Younes Personal Stuff\\Coding Folder\\04 - School and Learning\\GL\\TP4\\TP4_GL\\TP4_GL_Association\\TP4_GL_Association.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/workspaces/codespaces-blank/TP4_GL_Association/TP4_GL_Association.csproj",
+        "projectUniqueName": "C:\\.Younes Personal Stuff\\Coding Folder\\04 - School and Learning\\GL\\TP4\\TP4_GL\\TP4_GL_Association\\TP4_GL_Association.csproj",
         "projectName": "TP4_GL_Association",
-        "projectPath": "/workspaces/codespaces-blank/TP4_GL_Association/TP4_GL_Association.csproj",
-        "packagesPath": "/home/codespace/.nuget/packages/",
-        "outputPath": "/workspaces/codespaces-blank/TP4_GL_Association/obj/",
+        "projectPath": "C:\\.Younes Personal Stuff\\Coding Folder\\04 - School and Learning\\GL\\TP4\\TP4_GL\\TP4_GL_Association\\TP4_GL_Association.csproj",
+        "packagesPath": "C:\\Users\\youne\\.nuget\\packages\\",
+        "outputPath": "C:\\.Younes Personal Stuff\\Coding Folder\\04 - School and Learning\\GL\\TP4\\TP4_GL\\TP4_GL_Association\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
-          "/home/codespace/.nuget/NuGet/NuGet.Config"
+          "C:\\Users\\youne\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
         ],
         "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -39,7 +46,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.400"
+        "SdkAnalysisLevel": "11.0.100"
       },
       "frameworks": {
         "net10.0": {
@@ -56,12 +63,30 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[10.0.15, 10.0.15]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Host.win-x64",
+              "version": "[10.0.15, 10.0.15]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[10.0.15, 10.0.15]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[10.0.15, 10.0.15]"
+            }
+          ],
           "frameworkReferences": {
             "Microsoft.NETCore.App": {
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/10.0.403/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",

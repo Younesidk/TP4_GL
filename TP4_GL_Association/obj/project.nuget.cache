@@ -1,8 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "yRRZojbN6wo=",
+  "dgSpecHash": "ySj3IhGgcX0=",
   "success": true,
-  "projectFilePath": "/workspaces/codespaces-blank/TP4_GL_Association/TP4_GL_Association.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "C:\\.Younes Personal Stuff\\Coding Folder\\04 - School and Learning\\GL\\TP4\\TP4_GL\\TP4_GL_Association\\TP4_GL_Association.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\youne\\.nuget\\packages\\microsoft.netcore.app.ref\\10.0.15\\microsoft.netcore.app.ref.10.0.15.nupkg.sha512",
+    "C:\\Users\\youne\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\10.0.15\\microsoft.windowsdesktop.app.ref.10.0.15.nupkg.sha512",
+    "C:\\Users\\youne\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\10.0.15\\microsoft.aspnetcore.app.ref.10.0.15.nupkg.sha512",
+    "C:\\Users\\youne\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\10.0.15\\microsoft.netcore.app.host.win-x64.10.0.15.nupkg.sha512"
+  ],
   "logs": []
 }
